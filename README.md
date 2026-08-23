@@ -11,6 +11,11 @@ A collection of free, user-friendly web tools I've developed to help people with
 - [Rap Name Generator](#rap-name-generator)
 - [Japanese Name Generator](#japanese-name-generator)
 - [PostEasy](#posteasy)
+- [Arrow Go Guard](#arrow-go-guard)
+- [Image To Image](#image-to-image)
+- [PetPedia](#petpedia)
+- [Pokémon Wiki](#pokémon-wiki)
+- [Relaxing Game](#relaxing-game)
 
 ---
 
@@ -166,6 +171,129 @@ A microblogging platform that makes content sharing simple and anonymous - no ac
 - Job postings
 - Event announcements
 - Temporary content sharing
+
+---
+
+## 🏹 Arrow Go Guard
+
+**Website:** [arrowgo.net](https://arrowgo.net)
+
+A quick online logic puzzle game where players clear animal arrows by finding open paths while managing time and lives.
+
+### Features
+
+- **Clear-Path Puzzles** - Launch animal arrows only when their route off the board is open
+- **Level Progression** - Advance through increasingly challenging browser-based puzzle levels
+- **Time & Lives** - Balance speed and accuracy while avoiding blocked moves
+- **Helpful Power-Ups** - Use hints, freeze, revives, and extra time at key moments
+- **Guest Play** - Start playing without creating an account
+- **Multi-Language** - Available in multiple languages
+
+### Use Cases
+
+- Quick logic-puzzle breaks
+- Casual browser gaming
+- Practicing visual planning and decision-making
+- Players who enjoy short, level-based challenges
+
+---
+
+## 🖼️ Image To Image
+
+**Website:** [image-to-image.org](https://image-to-image.org)
+
+An AI image generation and editing platform for transforming existing images with natural-language prompts while preserving important visual details.
+
+### Features
+
+- **Image-to-Image AI** - Upload an image and describe the transformation you want
+- **Prompt-Based Editing** - Change objects, colors, lighting, materials, backgrounds, and styles
+- **Structure Preservation** - Retain subjects, layouts, proportions, and composition when needed
+- **Multiple AI Models** - Choose from different models based on quality, resolution, and credit cost
+- **Creative Tool Suite** - Generate, restore, upscale, enhance, and remove backgrounds
+- **Style Effects** - Apply a large collection of illustration, portrait, product, and editorial styles
+- **Multi-Language** - Available in more than 20 languages
+
+### Use Cases
+
+- Product and e-commerce imagery
+- Portrait and background editing
+- Architecture and interior visualization
+- Marketing and social media graphics
+- Creative concept development
+
+---
+
+## 🐾 PetPedia
+
+**Website:** [pet-pedia.org](https://pet-pedia.org)
+
+A curated encyclopedia of cat and dog breeds designed to help pet lovers discover companions that fit their lifestyle.
+
+### Features
+
+- **Extensive Breed Library** - Explore 100 cat breeds and nearly 200 dog breeds
+- **Detailed Profiles** - Review origin, lifespan, weight, coat type, and temperament
+- **Cat & Dog Categories** - Browse dedicated collections for feline and canine breeds
+- **Popular Breeds** - Quickly discover well-known companions such as Maine Coons, Labradors, and Beagles
+- **Lifestyle Matching** - Compare breed traits to find a suitable pet
+
+### Use Cases
+
+- Researching a pet before adoption
+- Comparing cat and dog breeds
+- Learning about breed temperament and care needs
+- Discovering breeds suited to a particular lifestyle
+
+---
+
+## ⚡ Pokémon Wiki
+
+**Website:** [pokemon-wiki.org](https://pokemon-wiki.org)
+
+A comprehensive fan-made Pokémon encyclopedia with detailed Pokédex data, moves, abilities, items, types, and game guides.
+
+### Features
+
+- **Complete Pokédex** - Browse 1,000+ Pokémon with stats, moves, and evolution chains
+- **Game-Specific Pokédexes** - Explore regional data from Generation 1 through Generation 9
+- **Moves, Abilities & Items** - Look up battle effects, power, accuracy, and compatible Pokémon
+- **Type Matchups** - Check strengths, weaknesses, and all 18 Pokémon types
+- **Specialized Lists** - Browse shiny Pokémon, size comparisons, competitive stats, and Pokémon GO data
+- **Team-Building Resources** - Research natures, EV spreads, movesets, and base stats
+- **Multi-Language** - Available in English and Spanish
+
+### Use Cases
+
+- Planning teams and battle strategies
+- Checking evolution requirements and move learnsets
+- Comparing Pokémon stats and type matchups
+- Exploring data across different game generations
+
+---
+
+## 🧩 Relaxing Game
+
+**Website:** [relaxing-game.com](https://relaxing-game.com)
+
+A calm collection of familiar online puzzles that start instantly in the browser with no account or download required.
+
+### Features
+
+- **10 Free Games** - Play Sudoku, Minesweeper, 2048, Nonogram, Solitaire, and more
+- **Instant Play** - Start every puzzle directly in the browser
+- **Calm Experience** - Enjoy clean interfaces without noisy interstitials
+- **Touch Friendly** - Play on phones and tablets with responsive touch controls
+- **Keyboard & Mouse Support** - Use familiar desktop controls where appropriate
+- **Local Progress** - Remember useful game state on your device
+- **Multi-Language** - Available in multiple languages
+
+### Use Cases
+
+- Taking a calm break between tasks
+- Practicing logic, memory, and pattern recognition
+- Playing familiar puzzles on mobile or desktop
+- Enjoying short games without registration
 
 ---
 
