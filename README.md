@@ -1,6 +1,6 @@
 # 🛠️ My Tool Collection
 
-A collection of free, user-friendly web tools I've developed to help people with everyday tasks. All tools are completely free to use with no registration required.
+A collection of user-friendly web tools and services I've developed to help people with everyday tasks. Pricing and account requirements vary by product.
 
 ---
 
@@ -16,6 +16,7 @@ A collection of free, user-friendly web tools I've developed to help people with
 - [PetPedia](#petpedia)
 - [Pokémon Wiki](#pokémon-wiki)
 - [Relaxing Game](#relaxing-game)
+- [LLMFly AI](#llmfly-ai)
 
 ---
 
@@ -297,9 +298,33 @@ A calm collection of familiar online puzzles that start instantly in the browser
 
 ---
 
+## 🚀 LLMFly AI
+
+**Website:** [llmfly.ai](https://llmfly.ai/)
+
+A unified AI API platform for accessing GPT, Claude, Gemini, and Grok through an OpenAI-compatible interface.
+
+### Features
+
+- **Unified Model Access** - Call models from multiple providers through one API
+- **OpenAI SDK Compatibility** - Connect using your existing client by updating the base URL, API key, and model ID
+- **Separate API Keys** - Manage and revoke keys independently for each app and environment
+- **Model Pricing Catalog** - Compare input, output, and available cache rates before sending requests
+- **Usage History** - Review request consumption and charges with model-specific usage-based billing
+- **Developer Resources** - Find quickstart guides, SDK examples, and model comparisons
+
+### Use Cases
+
+- Building AI chatbots and agents
+- Connecting coding tools such as Claude Code, Codex, and Cursor
+- Adding model calls to automation scripts and backend services
+- Comparing models and costs for different workloads
+
+---
+
 ## 🌟 About Me
 
-I'm passionate about creating simple, free tools that solve real problems. All these applications are designed with user experience in mind - no complicated sign-ups, no tracking, just useful functionality.
+I'm passionate about creating simple tools and services that solve real problems. All these applications are designed with user experience and useful functionality in mind.
 
 ## 📫 Contact
 
@@ -309,7 +334,7 @@ Feel free to reach out if you have any questions, suggestions, or collaboration 
 
 ## 📄 License
 
-All tools are free to use. Individual terms of service and privacy policies are available on each website.
+Individual pricing, terms of service, and privacy policies are available on each website.
 
 ---
 
