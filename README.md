@@ -1,367 +1,210 @@
-# 🛠️ My Tool Collection
+<div align="center">
 
-A collection of user-friendly web tools and services I've developed to help people with everyday tasks. Pricing and account requirements vary by product.
+# Road of Develop
 
----
+**An independent developer’s collection of products, tools, and experiments.**
 
-## 📋 Table of Contents
+From running a SaaS business to taking a puzzle break — things I build for work, creativity, and everyday life.
 
-- [Dashloom](#dashloom)
-- [LLMFly AI](#llmfly-ai)
-- [Relaxing Game](#relaxing-game)
-- [Pokémon Wiki](#pokémon-wiki)
-- [PetPedia](#petpedia)
-- [Image To Image](#image-to-image)
-- [Arrow Go Guard](#arrow-go-guard)
-- [PostEasy](#posteasy)
-- [Japanese Name Generator](#japanese-name-generator)
-- [Rap Name Generator](#rap-name-generator)
-- [VIP Calendar](#vip-calendar)
-- [Morse Code Master](#morse-code-master)
+[Explore the products](#product-index) · [About this collection](#about-this-collection)
+
+</div>
 
 ---
 
-## 📊 Dashloom
+## Product index
 
-**Website:** [dashloom.dev](https://dashloom.dev/)
+Browse by purpose, then jump into a product below. Newer additions appear first.
 
-A unified dashboard that brings traffic, revenue, users, subscriptions, and system health together for every product you manage.
+| Product | Category | What it helps you do |
+| :--- | :--- | :--- |
+| [Dashloom](#dashloom) | Analytics & operations | See traffic, revenue, and system health across your products. |
+| [LLMFly AI](#llmfly-ai) | AI infrastructure | Connect to multiple model providers through one API. |
+| [Relaxing Game](#relaxing-game) | Casual games | Take a quiet break with familiar browser puzzles. |
+| [Pokémon Wiki](#pokémon-wiki) | Game reference | Research Pokémon, moves, evolutions, and team matchups. |
+| [PetPedia](#petpedia) | Pet reference | Explore cat and dog breeds that fit your lifestyle. |
+| [Image To Image](#image-to-image) | AI creativity | Transform and refine images with natural-language prompts. |
+| [Arrow Go Guard](#arrow-go-guard) | Logic puzzles | Clear the board by planning each arrow’s escape route. |
+| [PostEasy](#posteasy) | Publishing | Turn a quick update into a shareable post. |
+| [Japanese Name Generator](#japanese-name-generator) | Names & writing | Explore Japanese names, readings, and meanings. |
+| [Rap Name Generator](#rap-name-generator) | Names & music | Find stage-name ideas that match your style. |
+| [VIP Calendar](#vip-calendar) | Planning | Plan around holidays across countries and years. |
+| [Morse Code Master](#morse-code-master) | Learning & utilities | Translate, listen to, and practice Morse code. |
 
-### Features
+## Dashloom
 
-- **Multi-Product Overview** - Compare product metrics across matching date ranges, with data sources and last-sync times visible
-- **Connected Data Sources** - Import analytics, search, billing, database, and infrastructure metrics from services such as Google Analytics, Search Console, Stripe, and Cloudflare
-- **Verifiable AI Analysis** - Explore changes with source-linked results and your choice of OpenAI-compatible models
-- **Scheduled Reports** - Send daily, weekly, or monthly updates to email, Slack, Discord, or a webhook
-- **Custom Metrics** - Pull data from REST endpoints or push metrics from your own server and scripts
-- **Flexible Hosting** - Choose the MIT-licensed open-source edition for self-hosting or a managed Dashloom Cloud plan
+`Analytics & operations`
 
-### Use Cases
+**Your product numbers, together.** Dashloom brings traffic, revenue, users, subscriptions, and system health into one dashboard, so you can review how your products are doing without opening each service separately.
 
-- Tracking multiple products as an indie developer
-- Reviewing SaaS revenue, subscriptions, and growth
-- Comparing SEO performance with signups and revenue
-- Monitoring infrastructure and deployment health
-- Preparing recurring client and team reports
+- **Connect your stack.** Bring in data from Google Analytics, Search Console, Stripe, Cloudflare, databases, and custom metrics endpoints.
+- **Understand the changes.** Compare matching periods and explore AI analysis with sources, date ranges, and sync times attached.
+- **Make reporting routine.** Schedule reports for your team and choose between managed Cloud plans and MIT-licensed self-hosting.
 
----
-
-## 🚀 LLMFly AI
-
-**Website:** [llmfly.ai](https://llmfly.ai/)
-
-A unified AI API platform for accessing GPT, Claude, Gemini, and Grok through an OpenAI-compatible interface.
-
-### Features
-
-- **Unified Model Access** - Call models from multiple providers through one API
-- **OpenAI SDK Compatibility** - Connect using your existing client by updating the base URL, API key, and model ID
-- **Separate API Keys** - Manage and revoke keys independently for each app and environment
-- **Model Pricing Catalog** - Compare input, output, and available cache rates before sending requests
-- **Usage History** - Review request consumption and charges with model-specific usage-based billing
-- **Developer Resources** - Find quickstart guides, SDK examples, and model comparisons
-
-### Use Cases
-
-- Building AI chatbots and agents
-- Connecting coding tools such as Claude Code, Codex, and Cursor
-- Adding model calls to automation scripts and backend services
-- Comparing models and costs for different workloads
+[Visit Dashloom →](https://dashloom.dev/)
 
 ---
 
-## 🧩 Relaxing Game
+## LLMFly AI
 
-**Website:** [relaxing-game.com](https://relaxing-game.com)
+`AI infrastructure`
 
-A calm collection of familiar online puzzles that start instantly in the browser with no account or download required.
+**One integration for multiple AI models.** Access GPT, Claude, Gemini, and Grok through an OpenAI-compatible API for apps, agents, coding tools, and automation scripts.
 
-### Features
+- **Keep your existing client.** Configure the base URL, API key, and model ID in your OpenAI SDK integration.
+- **Separate your environments.** Create independent keys for different apps and revoke them individually.
+- **Track model costs.** Check model-specific rates and review request consumption in usage history.
 
-- **10 Free Games** - Play Sudoku, Minesweeper, 2048, Nonogram, Solitaire, and more
-- **Instant Play** - Start every puzzle directly in the browser
-- **Calm Experience** - Enjoy clean interfaces without noisy interstitials
-- **Touch Friendly** - Play on phones and tablets with responsive touch controls
-- **Keyboard & Mouse Support** - Use familiar desktop controls where appropriate
-- **Local Progress** - Remember useful game state on your device
-- **Multi-Language** - Available in multiple languages
-
-### Use Cases
-
-- Taking a calm break between tasks
-- Practicing logic, memory, and pattern recognition
-- Playing familiar puzzles on mobile or desktop
-- Enjoying short games without registration
+[Visit LLMFly AI →](https://llmfly.ai/)
 
 ---
 
-## ⚡ Pokémon Wiki
+## Relaxing Game
 
-**Website:** [pokemon-wiki.org](https://pokemon-wiki.org)
+`Casual games`
 
-A comprehensive fan-made Pokémon encyclopedia with detailed Pokédex data, moves, abilities, items, types, and game guides.
+**A small pause in a busy day.** Play familiar puzzles directly in your browser, with a calm interface and no account or download required.
 
-### Features
+- **Pick a familiar game.** Choose from Sudoku, Minesweeper, 2048, Nonogram, Solitaire, and more.
+- **Play on your terms.** Use touch controls on mobile or a keyboard and mouse on desktop.
+- **Return when you like.** Local progress keeps useful game state on your device.
 
-- **Complete Pokédex** - Browse 1,000+ Pokémon with stats, moves, and evolution chains
-- **Game-Specific Pokédexes** - Explore regional data from Generation 1 through Generation 9
-- **Moves, Abilities & Items** - Look up battle effects, power, accuracy, and compatible Pokémon
-- **Type Matchups** - Check strengths, weaknesses, and all 18 Pokémon types
-- **Specialized Lists** - Browse shiny Pokémon, size comparisons, competitive stats, and Pokémon GO data
-- **Team-Building Resources** - Research natures, EV spreads, movesets, and base stats
-- **Multi-Language** - Available in English and Spanish
-
-### Use Cases
-
-- Planning teams and battle strategies
-- Checking evolution requirements and move learnsets
-- Comparing Pokémon stats and type matchups
-- Exploring data across different game generations
+[Play Relaxing Game →](https://relaxing-game.com)
 
 ---
 
-## 🐾 PetPedia
+## Pokémon Wiki
 
-**Website:** [pet-pedia.org](https://pet-pedia.org)
+`Game reference`
 
-A curated encyclopedia of cat and dog breeds designed to help pet lovers discover companions that fit their lifestyle.
+**A reference for your next team or playthrough.** Browse a fan-made Pokémon encyclopedia covering Pokédex entries, moves, abilities, items, and game guides.
 
-### Features
+- **Research each Pokémon.** Look up stats, evolution chains, and move learnsets.
+- **Plan your matchups.** Compare types, battle effects, natures, and training details.
+- **Explore across games.** Browse regional Pokédexes and specialized lists for different ways to play.
 
-- **Extensive Breed Library** - Explore 100 cat breeds and nearly 200 dog breeds
-- **Detailed Profiles** - Review origin, lifespan, weight, coat type, and temperament
-- **Cat & Dog Categories** - Browse dedicated collections for feline and canine breeds
-- **Popular Breeds** - Quickly discover well-known companions such as Maine Coons, Labradors, and Beagles
-- **Lifestyle Matching** - Compare breed traits to find a suitable pet
-
-### Use Cases
-
-- Researching a pet before adoption
-- Comparing cat and dog breeds
-- Learning about breed temperament and care needs
-- Discovering breeds suited to a particular lifestyle
+[Explore Pokémon Wiki →](https://pokemon-wiki.org)
 
 ---
 
-## 🖼️ Image To Image
+## PetPedia
 
-**Website:** [image-to-image.org](https://image-to-image.org)
+`Pet reference`
 
-An AI image generation and editing platform for transforming existing images with natural-language prompts while preserving important visual details.
+**Get to know a breed before bringing one home.** Explore cat and dog profiles to understand their traits and consider how they might fit your household.
 
-### Features
+- **Browse both cats and dogs.** Discover familiar favorites and less well-known breeds.
+- **Read beyond appearances.** Review temperament, size, coat, lifespan, and origin.
+- **Compare lifestyle needs.** Research breed characteristics as part of your adoption or pet-care planning.
 
-- **Image-to-Image AI** - Upload an image and describe the transformation you want
-- **Prompt-Based Editing** - Change objects, colors, lighting, materials, backgrounds, and styles
-- **Structure Preservation** - Retain subjects, layouts, proportions, and composition when needed
-- **Multiple AI Models** - Choose from different models based on quality, resolution, and credit cost
-- **Creative Tool Suite** - Generate, restore, upscale, enhance, and remove backgrounds
-- **Style Effects** - Apply a large collection of illustration, portrait, product, and editorial styles
-- **Multi-Language** - Available in more than 20 languages
-
-### Use Cases
-
-- Product and e-commerce imagery
-- Portrait and background editing
-- Architecture and interior visualization
-- Marketing and social media graphics
-- Creative concept development
+[Explore PetPedia →](https://pet-pedia.org)
 
 ---
 
-## 🏹 Arrow Go Guard
+## Image To Image
 
-**Website:** [arrowgo.net](https://arrowgo.net)
+`AI creativity`
 
-A quick online logic puzzle game where players clear animal arrows by finding open paths while managing time and lives.
+**Start with an image. Describe what comes next.** Generate visual variations and edit existing images using natural-language instructions.
 
-### Features
+- **Change the details.** Adjust objects, backgrounds, lighting, colors, materials, and styles.
+- **Guide the transformation.** Work from an existing subject or composition and choose a model for the result you need.
+- **Finish the image.** Use restoration, upscaling, enhancement, and background-removal tools for creative and product work.
 
-- **Clear-Path Puzzles** - Launch animal arrows only when their route off the board is open
-- **Level Progression** - Advance through increasingly challenging browser-based puzzle levels
-- **Time & Lives** - Balance speed and accuracy while avoiding blocked moves
-- **Helpful Power-Ups** - Use hints, freeze, revives, and extra time at key moments
-- **Guest Play** - Start playing without creating an account
-- **Multi-Language** - Available in multiple languages
-
-### Use Cases
-
-- Quick logic-puzzle breaks
-- Casual browser gaming
-- Practicing visual planning and decision-making
-- Players who enjoy short, level-based challenges
+[Try Image To Image →](https://image-to-image.org)
 
 ---
 
-## 📝 PostEasy
+## Arrow Go Guard
 
-**Website:** [post-easy.org](https://post-easy.org/)
+`Logic puzzles`
 
-A microblogging platform that makes content sharing simple and anonymous - no account required.
+**Every arrow needs a clear way out.** Plan the order of your moves to clear animal arrows from the board while managing time and lives.
 
-### Features
+- **Read the board.** Find open paths before launching an arrow.
+- **Work through the levels.** Take on increasingly challenging layouts in short browser sessions.
+- **Get help when stuck.** Use hints, freezes, revives, and extra time at key moments.
 
-- **Anonymous Posting** - Share content without creating an account
-- **Multi-Media Support** - Post text, images, videos, and links
-- **90-Day Expiry** - Content stays fresh with automatic expiration
-- **Permanent Boost** - Pay once to keep posts forever
-- **Instant Publishing** - No approval process needed
-- **Privacy First** - No tracking, no data collection
-- **SEO Friendly** - Your content gets discovered by search engines
-- **Lightning Fast** - Optimized for speed globally
-
-### How It Works
-
-1. **Write** - Compose your content with a clean editor
-2. **Publish** - Hit publish and go live instantly
-3. **Share** - Share the link anywhere, readers don't need to log in
-
-### Perfect For
-
-- Quick thoughts and ideas
-- News and updates
-- Job postings
-- Event announcements
-- Temporary content sharing
+[Play Arrow Go Guard →](https://arrowgo.net)
 
 ---
 
-## 🎌 Japanese Name Generator
+## PostEasy
 
-**Website:** [namegeneratorjapanese.com](https://namegeneratorjapanese.com/)
+`Publishing`
 
-Generate authentic Japanese names with deep cultural meaning, complete with kanji, romaji, and detailed explanations.
+**Write it, publish it, share the link.** PostEasy is a lightweight publishing tool for quick thoughts, announcements, and updates without creating an account.
 
-### Features
+- **Mix your formats.** Publish text, images, videos, and links.
+- **Share a single page.** Give readers a direct link to your post.
+- **Choose how long it stays.** Posts expire after 90 days, with a paid option to keep them available permanently.
 
-- **Authentic Names** - Creates culturally accurate Japanese names with proper structure
-- **Kanji Database** - Thousands of kanji combinations with specific meanings
-- **Multiple Representations** - Names include romaji, hiragana, and kanji
-- **Customization Options** - Filter by gender, kanji count, and meaning tags
-- **Name Converter** - Convert English names to Japanese equivalents
-- **Pet Name Generator** - 150+ cute Japanese names for dogs and cats
-- **Cultural Insights** - Learn about Japanese naming traditions and history
-- **Blog Resources** - Articles on Japanese names, meanings, and culture
-
-### Name Categories
-
-- Traditional Japanese names
-- Modern anime-inspired names
-- Nature-inspired names (Sakura, Haruka, etc.)
-- Virtue-based names (Kenji, Akira, etc.)
-- Pet names (Mochi, Hana, Kuro, etc.)
-
-### Use Cases
-
-- Writers and novelists
-- Anime and manga creators
-- Game developers
-- Roleplayers and cosplayers
-- Parents seeking Japanese names
-- Pet owners
+[Open PostEasy →](https://post-easy.org/)
 
 ---
 
-## 🎤 Rap Name Generator
+## Japanese Name Generator
 
-**Website:** [generaterapname.xyz](https://generaterapname.xyz/)
+`Names & writing`
 
-An AI-powered rap name generator that helps aspiring hip hop artists discover their perfect stage name.
+**Find a name and understand its meaning.** Explore Japanese name ideas for characters, creative projects, and pets, with written forms and readings alongside explanations.
 
-### Features
+- **See how names are written.** View kanji, hiragana, and romaji representations.
+- **Narrow your search.** Explore options by gender, kanji count, or meaning.
+- **Follow an idea.** Browse traditional, anime-inspired, nature-themed, and pet names, plus naming guides.
 
-- **AI-Powered Algorithm** - Creates authentic rapper names based on real hip hop naming conventions
-- **Personalized Results** - Enter your real name and style adjectives for tailored suggestions
-- **Instant Generation** - Get 8 professional rapper name suggestions immediately
-- **Random Generator** - Quick inspiration with random name generation
-- **Social Sharing** - Share your new name on Twitter, Facebook, Instagram, TikTok, and more
-- **Multi-Language** - Available in English, Chinese (中文), and Japanese (日本語)
-- **100% Free** - No sign-up, no hidden fees, no premium version
-
-### Use Cases
-
-- Aspiring rappers and hip hop artists
-- Music producers and beatmakers
-- Content creators and streamers
-- SoundCloud, Spotify, and YouTube artists
-- Stage name rebranding
+[Explore Japanese Names →](https://namegeneratorjapanese.com/)
 
 ---
 
-## 📅 VIP Calendar
+## Rap Name Generator
 
-**Website:** [vipcalendar.me](https://vipcalendar.me/en)
+`Names & music`
 
-Your complete holiday planning resource with worldwide coverage and multiple viewing options.
+**Find a stage name that feels like you.** Turn your name and style preferences into rapper-name ideas for music, streaming, or a new creative identity.
 
-### Features
+- **Make it personal.** Add your name and descriptive words to shape the suggestions.
+- **Explore alternatives.** Generate a batch of ideas or try random names for inspiration.
+- **Share your favorites.** Use the sharing options to get feedback on a new identity.
 
-- **Global Holiday Database** - Public holidays from countries worldwide with cultural context
-- **Multiple Views** - Yearly, half-year, monthly, and weekly calendar layouts
-- **Print & Download** - Optimized for A4 and Letter paper sizes, downloadable as PDF
-- **ICS Import** - Import personal events from Google Calendar, Outlook, or Apple Calendar
-- **Multi-Year Support** - Browse calendars from 2024 to 2028
-- **Multi-Language** - Available in multiple languages
-- **Country Switching** - Instantly explore local holidays for any region
-
-### Popular Calendars
-
-- 🇺🇸 USA Calendar
-- 🇬🇧 UK Calendar
-- 🇨🇦 Canada Calendar
-- 🇦🇺 Australia Calendar
-- 🇩🇪 Germany Calendar
-
-### Use Cases
-
-- Travel planning around international holidays
-- Remote team coordination across time zones
-- Event scheduling and conflict avoidance
-- Cultural education and exploration
+[Generate Rap Names →](https://generaterapname.xyz/)
 
 ---
 
-## 🔤 Morse Code Master
+## VIP Calendar
 
-**Website:** [morsecodemaster.com](https://morsecodemaster.com/en/)
+`Planning`
 
-A comprehensive Morse code learning and translation platform designed for beginners and enthusiasts alike.
+**See the holidays before making the plan.** Browse calendars across countries and years for travel, events, and coordination with people in different regions.
 
-### Features
+- **Change your perspective.** Switch between yearly, half-year, monthly, and weekly views.
+- **Bring your own dates.** Import personal events through ICS files.
+- **Take your plan offline.** Print a calendar or download a PDF in A4 or Letter format.
 
-- **Instant Translation** - Convert text to Morse code and vice versa in real-time
-- **Audio Playback** - Listen to Morse code with adjustable speed (WPM), frequency, and volume
-- **Visual Flash Mode** - Learn through visual light flash representations
-- **Offline Support** - Works in your browser without an internet connection once loaded
-- **Interactive Lessons** - Structured learning path including the Koch Method course
-- **Games & Practice** - Fun ways to reinforce your Morse code skills
-- **Complete Codebook** - Full Morse code alphabet, numbers, and punctuation reference
-- **Knowledge Base** - History, abbreviations, common words and phrases
-
-### Use Cases
-
-- Amateur radio operators
-- Emergency communication training
-- Educational purposes
-- Creating Morse code jewelry designs
-- Historical and cultural learning
+[Open VIP Calendar →](https://vipcalendar.me/en)
 
 ---
 
-## 🌟 About Me
+## Morse Code Master
 
-I'm passionate about creating simple tools and services that solve real problems. All these applications are designed with user experience and useful functionality in mind.
+`Learning & utilities`
 
-## 📫 Contact
+**Learn the rhythm behind the dots and dashes.** Translate messages and build Morse code skills through listening, visual signals, lessons, and practice.
 
-Feel free to reach out if you have any questions, suggestions, or collaboration ideas!
+- **Translate and play.** Convert between text and Morse code, then listen at an adjustable speed.
+- **Practice in different ways.** Use flash signals, structured lessons, games, and exercises.
+- **Keep a reference nearby.** Look up letters, numbers, punctuation, abbreviations, and common phrases.
 
----
-
-## 📄 License
-
-Individual pricing, terms of service, and privacy policies are available on each website.
+[Try Morse Code Master →](https://morsecodemaster.com/en/)
 
 ---
 
-*Made with ❤️ for the community*
+## About this collection
+
+I build products around specific tasks: understanding a business, creating something, finding an answer, or enjoying a short break. This repository brings those projects together as a growing record of what I make.
+
+Feedback and ideas are welcome through the contact options on each product’s website.
+
+*Pricing, account requirements, availability, and terms vary by product. Please check each website for current details.*
+
+[Back to the product index ↑](#product-index)
