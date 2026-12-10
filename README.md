@@ -19,7 +19,6 @@ Browse by purpose, then jump into a product below. Newer additions appear first.
 | Product | Category | What it helps you do |
 | :--- | :--- | :--- |
 | [Dashloom](#dashloom) | Analytics & operations | See traffic, revenue, and system health across your products. |
-| [LLMFly AI](#llmfly-ai) | AI infrastructure | Connect to multiple model providers through one API. |
 | [Relaxing Game](#relaxing-game) | Casual games | Take a quiet break with familiar browser puzzles. |
 | [Pokémon Wiki](#pokémon-wiki) | Game reference | Research Pokémon, moves, evolutions, and team matchups. |
 | [PetPedia](#petpedia) | Pet reference | Explore cat and dog breeds that fit your lifestyle. |
@@ -42,20 +41,6 @@ Browse by purpose, then jump into a product below. Newer additions appear first.
 - **Make reporting routine.** Schedule reports for your team and choose between managed Cloud plans and MIT-licensed self-hosting.
 
 [Visit Dashloom →](https://dashloom.dev/)
-
----
-
-## LLMFly AI
-
-`AI infrastructure`
-
-**One integration for multiple AI models.** Access GPT, Claude, Gemini, and Grok through an OpenAI-compatible API for apps, agents, coding tools, and automation scripts.
-
-- **Keep your existing client.** Configure the base URL, API key, and model ID in your OpenAI SDK integration.
-- **Separate your environments.** Create independent keys for different apps and revoke them individually.
-- **Track model costs.** Check model-specific rates and review request consumption in usage history.
-
-[Visit LLMFly AI →](https://llmfly.ai/)
 
 ---
 
